@@ -15,7 +15,7 @@ Splunk, Windows Event Log, Sysmon을 활용한 Windows SOC 탐지 Lab입니다.
 - Log Sources : Windows Security Event Log, Sysmon
 - Attacker VM : Kali Linux
 
-## Lab Architecturer
+## Lab Architecture
 
 ![Lab Architecture](architecture/Lab-Diagram.png)
 
