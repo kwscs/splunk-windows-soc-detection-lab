@@ -17,7 +17,7 @@ Brute Force 공격으로 인한 로그인 실패가 반복된 뒤 계정이 잠�
 
 ## 시나리오
 
-Kali Linux에서 Windows 엔드포인트의 employee 계정을 대상으로 SecLists 워드리스트를 이용해 SMB Brute Force 공격을 수행되었다.
+Kali Linux에서 Windows 엔드포인트의 employee 계정을 대상으로 SecLists 워드리스트를 이용해 SMB Brute Force 공격이 수행되었다.
 
 ## SPL 쿼리
 

@@ -19,7 +19,7 @@
 
 ## 시나리오
 
-Windows 엔드포인트에서 powershell을 통해 whoami, ipconfig, net, net1, nltest, systeminfo 명령어를 짧은 시간 안에 여러 번 실행되었다.
+Windows 엔드포인트에서 PowerShell을 통해 `ipconfig /all`, `net user`, `net localgroup administrators`, `whoami /all` 명령어가 짧은 시간 안에 연속 실행되었다.
 
 ## SPL 쿼리
 

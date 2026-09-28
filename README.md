@@ -4,7 +4,7 @@ Splunk, Windows Event Log, Sysmon을 활용한 Windows SOC 탐지 Lab입니다.
 
 ## Project Overview
 
-이 프로젝트는 windows 환경에서 발생하는 인증 실패, 계정 잠금, Discovery 명령 실행, 의심스러운 외부 연결, 의심스러운 파일 생성 이벤트를 Splunk로 수집하고 탐지하는 보안관제 실습 프로젝트입니다.
+이 프로젝트는 windows 환경에서 발생하는 인증 실패, 계정 잠금, Discovery 명령 실행, 의심스러운 네트워크 연결, 의심스러운 파일 생성 이벤트를 Splunk로 수집하고 탐지하는 보안관제 실습 프로젝트입니다.
 
 ## Lab Environment
 
@@ -24,7 +24,7 @@ Splunk, Windows Event Log, Sysmon을 활용한 Windows SOC 탐지 Lab입니다.
 1. Brute Force 로그인 실패 탐지
 2. 로그인 실패 및 계정 잠금 탐지
 3. Discovery 명령어 연속 실행 탐지
-4. 의심스러운 외부 네트워크 연결 탐지
+4. 의심스러운 네트워크 연결 탐지
 5. 의심스러운 파일 생성 탐지
 
 ## Dashboard Screenshots

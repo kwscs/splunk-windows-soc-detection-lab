@@ -2,7 +2,7 @@
 
 ## 개요
 
-Windows 엔드포인트에서 PowerShell, cmd, rundll32, mshta와 같은 프로세스가 외부 IP로 네트워크 연결을 시도하는 이벤트를 탐지한다.
+Windows 엔드포인트에서 PowerShell, cmd, rundll32, mshta와 같은 프로세스가 localhost가 아닌 ip로 네트워크 연결을 시도하는 이벤트를 탐지한다.
 
 ## 사용 로그
 
@@ -41,5 +41,5 @@ main 인덱스의 Microsoft-Windows-Sysmon/Operational에서 네트워크 연결
 
 ![Suspicious Network Connection Detection](../screenshots/detections/04_suspicious_connection.png)
 
-`employee` 사용자의 PowerShell 프로세스에서 `192.168.122.96:8080`으로 네트워크 연결이 이벤트가 탐지되었다.
+`employee` 사용자의 PowerShell 프로세스에서 `192.168.122.96:8080`으로 네트워크 연결 이벤트가 탐지되었다.
 
